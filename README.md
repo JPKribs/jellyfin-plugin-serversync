@@ -1,3 +1,8 @@
+> [!CAUTION]
+> **Server Sync is retired.** It gets no new features or fixes. Its successor is **[Zooid](https://github.com/siphonophore-org/zooid)**, part of the [Siphonophore](https://github.com/siphonophore-org/siphonophore) project.
+>
+> Zooid syncs Content, Metadata, and People between servers that connect with a join code. It does not sync History, Users, or Playlists. See the **[Zooid documentation](https://zooid.siphonophore.org)** to get started.
+
 <img src="docs/assets/icon.png" alt="Server Sync" width="96" align="left">
 
 A Jellyfin plugin that keeps several Jellyfin servers in step. It syncs **Content**, **History**, **Metadata**, **People**, **Users**, and **Playlists** across servers, on a schedule and, between servers that both run the plugin, as changes happen.
