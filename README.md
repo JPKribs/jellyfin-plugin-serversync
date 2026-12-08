@@ -1,7 +1,14 @@
-> [!CAUTION]
-> **Server Sync is retired.** It gets no new features or fixes. Its successor is **[Zooid](https://github.com/siphonophore-org/zooid)**, part of the [Siphonophore](https://github.com/siphonophore-org/siphonophore) project.
->
-> Zooid syncs Content, Metadata, and People between servers that connect with a join code. It does not sync History, Users, or Playlists. See the **[Zooid documentation](https://zooid.siphonophore.org)** to get started.
+## Deprecation
+
+<img src="https://raw.githubusercontent.com/siphonophore-org/siphonophore/main/brand/zooid/logo.svg" alt="Zooid" width="96" align="left">
+
+**Server Sync is retired in favor of [Zooid](https://github.com/siphonophore-org/zooid).** Content, Metadata and People sync are part of Zooid.
+
+This plugin gets no updates after **January 1, 2027**, when this repository is archived. Install Zooid from `https://repo.siphonophore.org/stable` and see the [Zooid documentation](https://zooid.siphonophore.org) to get started.
+
+<br clear="left">
+
+---
 
 <img src="docs/assets/icon.png" alt="Server Sync" width="96" align="left">
 
